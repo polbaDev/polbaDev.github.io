@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pol Balaguer Canet, desarrollador web</title>
+  <meta name="description" content="Desarrollador web en Serac Estudi Digital. Creo y mantengo webs con WordPress, PHP y JavaScript.">
+  <meta property="og:title" content="Pol Balaguer Canet, desarrollador web">
+  <meta property="og:description" content="Creo y mantengo webs con WordPress, PHP y JavaScript.">
+  <meta property="og:image" content="https://polbadev.github.io/assets/banner.jpg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#6B1D2A">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Ir al contenido</a>
+
+  <header class="cabecera">
+    <div class="envoltorio cabecera__fila">
+      <a class="cabecera__nombre" href="#">Pol Balaguer Canet</a>
+      <nav aria-label="Secciones">
+        <ul class="nav">
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#trayectoria">Trayectoria</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="presentacion envoltorio" aria-labelledby="titulo">
+      <h1 id="titulo" class="presentacion__titulo">Pol Balaguer Canet</h1>
+      <div class="presentacion__cuerpo">
+        <img class="presentacion__foto" src="assets/pol.jpg" alt="Pol sonriendo, con camisa blanca y corbata granate" width="800" height="800">
+        <div>
+          <p class="presentacion__texto">
+            Desarrollador web en Serac Estudi Digital. Creo y mantengo webs con WordPress: maquetación con HTML y CSS y, cuando hace falta, desarrollos en PHP y JavaScript.
+          </p>
+          <p class="presentacion__lugar">Molins de Rei, Barcelona. Trabajo en remoto.</p>
+          <div class="acciones">
+            <a class="boton boton--lleno" href="#proyectos">Ver proyectos</a>
+            <a class="boton" href="https://www.linkedin.com/in/pol-balaguer-canet" rel="me">LinkedIn</a>
+            <a class="boton" href="https://github.com/polbaDev" rel="me">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pila" aria-labelledby="pila-titulo">
+      <div class="envoltorio pila__rejilla">
+        <div class="pila__intro">
+          <h2 id="pila-titulo">Aprendí la web de abajo arriba</h2>
+          <p>Antes de escribir mi primera línea de PHP ya montaba equipos y configuraba redes. Cada capa se apoya en la anterior, y saber qué pasa debajo me ayuda a entender por qué una web va lenta o falla.</p>
+        </div>
+        <!-- En el HTML van en el orden en que las aprendí; el CSS las apila de abajo arriba -->
+        <ol class="capas">
+          <li class="capa capa--1">
+            <span class="capa__nombre">Hardware</span>
+            <span class="capa__que">Montaje y mantenimiento de equipos</span>
+            <span class="capa__donde">SMX y Palau, 2022–2024</span>
+          </li>
+          <li class="capa capa--2">
+            <span class="capa__nombre">Sistemas y redes</span>
+            <span class="capa__que">Sistemas operativos, redes locales y soporte a usuarios</span>
+            <span class="capa__donde">SMX y Palau, 2022–2024</span>
+          </li>
+          <li class="capa capa--3">
+            <span class="capa__nombre">Servidor</span>
+            <span class="capa__que">PHP, WordPress, SQL y despliegue</span>
+            <span class="capa__donde">DAW y Serac, desde 2024</span>
+          </li>
+          <li class="capa capa--4">
+            <span class="capa__nombre">Interfaz</span>
+            <span class="capa__que">HTML, CSS y JavaScript</span>
+            <span class="capa__donde">DAW y Serac, desde 2024</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="proyectos" class="seccion envoltorio" aria-labelledby="proyectos-titulo">
+      <h2 id="proyectos-titulo" class="seccion__titulo">Proyectos</h2>
+
+      <article class="proyecto">
+        <div class="proyecto__cabeza">
+          <h3 class="proyecto__nombre">Polar</h3>
+          <p class="proyecto__resumen">Una app web para llevar una tienda entera: compras, ventas, stock, reservas y las cuentas entre socios.</p>
+        </div>
+        <ul class="proyecto__puntos">
+          <li>Caja pensada para el móvil: buscas o escaneas el producto, eliges cómo te pagan y calcula el cambio.</li>
+          <li>Pedido sugerido según lo que se vende y el stock que queda, listo para mandar al proveedor por WhatsApp.</li>
+          <li>Catálogo público donde los clientes reservan; la reserva aparta el stock y caduca sola si no se confirma.</li>
+          <li>Cuentas por persona, bloqueo tras varios intentos fallidos y copia de seguridad diaria.</li>
+        </ul>
+        <p class="proyecto__tecnologia">Next.js, TypeScript, PostgreSQL, Drizzle ORM, Tailwind CSS y Docker.</p>
+        <div class="proyecto__enlaces">
+          <a class="boton boton--lleno" href="https://polbadev.github.io/polar-demo/">Probar la demo</a>
+          <a class="enlace" href="https://github.com/polbaDev/polar-vapes">Ver el código en GitHub</a>
+        </div>
+        <p class="proyecto__nota">La demo es una versión reducida para una tienda de café de ejemplo: caja, inventario y pedido sugerido. Funciona en el navegador, sin instalar nada.</p>
+      </article>
+
+      <article class="proyecto proyecto--breve">
+        <div class="proyecto__cabeza">
+          <h3 class="proyecto__nombre">Esta web</h3>
+          <p class="proyecto__resumen">Hecha a mano con HTML, CSS y JavaScript, sin frameworks, y publicada con GitHub Pages.</p>
+        </div>
+        <a class="enlace" href="https://github.com/polbaDev/polbaDev.github.io">Ver el código en GitHub</a>
+      </article>
+    </section>
+
+    <section id="trayectoria" class="seccion envoltorio" aria-labelledby="trayectoria-titulo">
+      <h2 id="trayectoria-titulo" class="seccion__titulo">Trayectoria</h2>
+      <ol class="linea">
+        <li class="hito">
+          <p class="hito__fecha">2026 – 2027</p>
+          <div>
+            <h3 class="hito__titulo">Curso de especialización en Inteligencia Artificial y Big Data</h3>
+            <p class="hito__lugar">Institut Bernat el Ferrer (en curso)</p>
+          </div>
+        </li>
+        <li class="hito hito--trabajo">
+          <p class="hito__fecha">sept. 2026 – hoy</p>
+          <div>
+            <h3 class="hito__titulo">Desarrollador web</h3>
+            <p class="hito__lugar">Serac Estudi Digital. Media jornada, en remoto</p>
+          </div>
+        </li>
+        <li class="hito hito--trabajo">
+          <p class="hito__fecha">may. 2025 – mar. 2026</p>
+          <div>
+            <h3 class="hito__titulo">Desarrollador web en prácticas</h3>
+            <p class="hito__lugar">Serac Estudi Digital. FP Dual, 1.020 horas</p>
+          </div>
+        </li>
+        <li class="hito">
+          <p class="hito__fecha">2024 – 2026</p>
+          <div>
+            <h3 class="hito__titulo">Técnico Superior en Desarrollo de Aplicaciones Web (DAW)</h3>
+            <p class="hito__lugar">Institut Bernat el Ferrer</p>
+          </div>
+        </li>
+        <li class="hito hito--trabajo">
+          <p class="hito__fecha">sept. 2023 – jul. 2024</p>
+          <div>
+            <h3 class="hito__titulo">Técnico de soporte IT en prácticas</h3>
+            <p class="hito__lugar">Palau de la Música Catalana. FP Dual, 1.186 horas</p>
+          </div>
+        </li>
+        <li class="hito">
+          <p class="hito__fecha">2022 – 2024</p>
+          <div>
+            <h3 class="hito__titulo">Técnico en Sistemas Microinformáticos y Redes (SMX)</h3>
+            <p class="hito__lugar">Institut Bernat el Ferrer</p>
+          </div>
+        </li>
+      </ol>
+      <p class="leyenda"><span class="leyenda__marca" aria-hidden="true"></span>Trabajo y prácticas en empresa</p>
+    </section>
+
+    <section id="contacto" class="contacto" aria-labelledby="contacto-titulo">
+      <div class="envoltorio">
+        <h2 id="contacto-titulo" class="contacto__titulo">Hablemos</h2>
+        <p class="contacto__texto">Si tienes una web entre manos o buscas a alguien para tu equipo, escríbeme por LinkedIn.</p>
+        <div class="acciones">
+          <a class="boton boton--claro" href="https://www.linkedin.com/in/pol-balaguer-canet">Escribirme por LinkedIn</a>
+          <a class="boton boton--contorno-claro" href="https://github.com/polbaDev">Ver mi GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie envoltorio">
+    <p>© 2026 Pol Balaguer Canet</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
